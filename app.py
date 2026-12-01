@@ -1,7 +1,6 @@
 import streamlit as st
 
 st.set_page_config(page_title="Customer Churn Prediction", layout="wide")
-st.image("images/customer churn prediction dashboard.png", use_container_width=True)
 
 st.sidebar.title("Churn Prediction")
 st.sidebar.write("Customer Churn Dashboard")
